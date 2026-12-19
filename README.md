@@ -1,10 +1,11 @@
 # IUT Adventures
 
-> **Projet en cours de développement** — de nouveaux personnages et scènes arrivent bientôt !
+> **Projet en cours de développement** — de nouveaux personnages et scènes arrivent bientôt ! <br> 
+> Sur mon temps libre, je développe une version 3D de ce jeu. Vous pourrez réellement vous balader dans l'IUT du littoral et rencontrer les personnages. D'autres fonctionnalités et easter eggs sont à venir... La direction artistique est d'avoir un jeu dans une ambiance rétro. <br>
+> Cette version du jeu est développée avec Godot, Pixelorama et Blender. 
 
 Jeu textuel à choix multiples développé dans le cadre du BUT1 (2025-2026).
 
-> Sur mon temps libre, je développe actuellement une version 3D de ce jeu. Vous pourrez réellement vous balader dans l'IUT et rencontrer les personnages. D'autres fonctionnalités et easter eggs sont à venir... 
 
 ## Principe du jeu
 
@@ -39,4 +40,8 @@ gcc iutadventures.c -o iutadventures
 .\iutadventures.exe
 ```
 
-**Autrice: PLAETEVOET Gaëlle — Projet BUT1 IUT (2025-2026)**
+## Part de l'IA dans ce jeu:
+Pour la version textuelle de ce jeu, le code en C a été rédigé **à l'aide d'une IA**. Les scènes, personnages et dialogues ainsi que la documentation et toute la version 3D ont/vont être réalisés à la main. <br>
+Pour la version 3D, je suis une **feuille de route**, elle générée par IA (Claude). Elle me sert de guide car je ne partais de rien au niveau des outils que j'utilise. (Disponible dans le dossier src).
+
+**Autrice: PLAETEVOET Gaëlle**
