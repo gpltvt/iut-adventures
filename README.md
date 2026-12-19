@@ -2,7 +2,9 @@
 
 > **Projet en cours de développement** — de nouveaux personnages et scènes arrivent bientôt !
 
-Jeu textuel à choix multiples développé dans le cadre du BUT1 (2025-2026).  
+Jeu textuel à choix multiples développé dans le cadre du BUT1 (2025-2026).
+
+> Sur mon temps libre, je développe actuellement une version 3D de ce jeu. Vous pourrez réellement vous balader dans l'IUT et rencontrer les personnages. D'autres fonctionnalités et easter eggs sont à venir... 
 
 ## Principe du jeu
 
